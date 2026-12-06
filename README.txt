@@ -11,3 +11,4 @@ RUDRARAJ KIDS (Owner: Krushna Kamble) - how to put it online (free, GitHub Pages
 6. Share that link with anyone. On their phone, open it in Chrome,
    tap the 3 dots > "Add to Home screen" / "Install app".
    It then opens like a normal app, and works offline after the first open.
+<meta name="google-site-verification" content="tvPfi8y5EFvaCYaw_apQGuwplF3kHxqrqZ412rYcdNE" />
